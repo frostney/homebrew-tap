@@ -44,7 +44,18 @@ jobs:
       - run: brew test-bot --only-tap-syntax
 
       - run: brew test-bot --only-formulae
+        id: formulae
         if: github.event_name == 'pull_request'
+
+      # brew test-bot only warns when a changed formula that has no bottle, as
+      # none in this tap has, does not install or fails its test.
+      - name: Fail when a formula was skipped or failed
+        if: steps.formulae.outputs.skipped_or_failed_formulae
+        env:
+          FORMULAE: ${{ steps.formulae.outputs.skipped_or_failed_formulae }}
+        run: |
+          echo "::error::Not installed and tested: $FORMULAE. The brew test-bot step above says why."
+          exit 1
 
       - name: Upload bottles as artifact
         if: always() && github.event_name == 'pull_request'
