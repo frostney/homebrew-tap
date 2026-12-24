@@ -1,5 +1,5 @@
 class Herakles < Formula
-  desc "Bun-first workspace orchestrator for many repositories"
+  desc "Bun-first workspace orchestrator for many Git repositories"
   homepage "https://github.com/frostney/herakles"
   license "MIT"
 
