@@ -47,14 +47,18 @@ jobs:
         id: formulae
         if: github.event_name == 'pull_request'
 
-      # brew test-bot only warns when a changed formula that has no bottle, as
-      # none in this tap has, does not install or fails its test.
+      # brew test-bot only warns when a changed formula without a bottle, as all
+      # in this tap are, is skipped or fails to install, link or pass its test.
+      # On Intel Macs it always skips herakles: gh, which herakles depends on,
+      # has no bottle there.
       - name: Fail when a formula was skipped or failed
-        if: steps.formulae.outputs.skipped_or_failed_formulae
+        if: >-
+          steps.formulae.outputs.skipped_or_failed_formulae &&
+          !(matrix.os == 'macos-15-intel' && steps.formulae.outputs.skipped_or_failed_formulae == 'frostney/tap/herakles')
         env:
           FORMULAE: ${{ steps.formulae.outputs.skipped_or_failed_formulae }}
         run: |
-          echo "::error::Not installed and tested: $FORMULAE. The brew test-bot step above says why."
+          echo "::error::Skipped or failed: $FORMULAE. The brew test-bot step above says why."
           exit 1
 
       - name: Upload bottles as artifact
