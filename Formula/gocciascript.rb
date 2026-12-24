@@ -43,6 +43,7 @@ class Gocciascript < Formula
   end
 
   test do
+    assert_equal "a dry run whose check fails", version.to_s
     output = pipe_output("#{bin}/GocciaRunner --print", "Goccia.version;\n")
     assert_match version.to_s, output
   end
