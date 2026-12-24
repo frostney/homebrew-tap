@@ -5,25 +5,25 @@ class Gocciascript < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/frostney/GocciaScript/releases/download/0.21.0/gocciascript-0.21.0-macos-arm64.zip"
-      sha256 "61b5a0f110f24f10bd349e0a6a0f52e15a989cf7742fbe0c7022734c105c99e9"
+      url "https://github.com/frostney/GocciaScript/releases/download/0.17.0/gocciascript-0.17.0-macos-arm64.zip"
+      sha256 "3650c6ab2c62418be9d3aee505cb0995895891e7cc47cb5dde19ae93ebba9d35"
     end
 
     on_intel do
-      url "https://github.com/frostney/GocciaScript/releases/download/0.21.0/gocciascript-0.21.0-macos-x64.zip"
-      sha256 "adcea859c3d35acdf907584d4abe26588fc00d3fd7fff202fa4264f56005808a"
+      url "https://github.com/frostney/GocciaScript/releases/download/0.17.0/gocciascript-0.17.0-macos-x64.zip"
+      sha256 "5d42bf2e2f655d58585db09cee22f88ce9af03a5265db4bbac4be7b54aebc55d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/frostney/GocciaScript/releases/download/0.21.0/gocciascript-0.21.0-linux-arm64.tar.gz"
-      sha256 "3fd7f8a1df904c7c7dfbc13c69a5c426e3229fc9ae72fbf6b2870004adcf531e"
+      url "https://github.com/frostney/GocciaScript/releases/download/0.17.0/gocciascript-0.17.0-linux-arm64.tar.gz"
+      sha256 "ab07a63a106815cb2050674c61cae3d46f2e36af6bce4f23b3e527fb7b256b3d"
     end
 
     on_intel do
-      url "https://github.com/frostney/GocciaScript/releases/download/0.21.0/gocciascript-0.21.0-linux-x64.tar.gz"
-      sha256 "0f20e33bd07adfabcebfc7afaf8157774319119954ef231a471c51f2b2c0d0bd"
+      url "https://github.com/frostney/GocciaScript/releases/download/0.17.0/gocciascript-0.17.0-linux-x64.tar.gz"
+      sha256 "c146cd5c0ca6cb5c824014e78a84bb201b6e15f1bf41295585388a51c75885dc"
     end
   end
 
@@ -36,12 +36,14 @@ class Gocciascript < Formula
       GocciaScriptLoaderBare
       GocciaTest262Runner
       GocciaTestRunner
+      GocciaWasmTestRunner
     ]
     chmod 0755, executables
     bin.install executables
   end
 
   test do
+    assert_equal "a dry run whose check fails", version.to_s
     output = pipe_output("#{bin}/GocciaRunner --print", "Goccia.version;\n")
     assert_match version.to_s, output
   end
