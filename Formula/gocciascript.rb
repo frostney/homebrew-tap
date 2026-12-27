@@ -5,25 +5,25 @@ class Gocciascript < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/frostney/GocciaScript/releases/download/0.21.0/gocciascript-0.21.0-macos-arm64.zip"
-      sha256 "61b5a0f110f24f10bd349e0a6a0f52e15a989cf7742fbe0c7022734c105c99e9"
+      url "https://github.com/frostney/GocciaScript/releases/download/0.22.0/gocciascript-0.22.0-macos-arm64.zip"
+      sha256 "3a365cd3e4b1451cf09e90cbbd06ce35429660c850e37f8a9c92557dcfb2ad8e"
     end
 
     on_intel do
-      url "https://github.com/frostney/GocciaScript/releases/download/0.21.0/gocciascript-0.21.0-macos-x64.zip"
-      sha256 "adcea859c3d35acdf907584d4abe26588fc00d3fd7fff202fa4264f56005808a"
+      url "https://github.com/frostney/GocciaScript/releases/download/0.22.0/gocciascript-0.22.0-macos-x64.zip"
+      sha256 "f71a45738a12088224eed59d15cd6a1afc44d63825618e5d8fdd20a3e871d317"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/frostney/GocciaScript/releases/download/0.21.0/gocciascript-0.21.0-linux-arm64.tar.gz"
-      sha256 "3fd7f8a1df904c7c7dfbc13c69a5c426e3229fc9ae72fbf6b2870004adcf531e"
+      url "https://github.com/frostney/GocciaScript/releases/download/0.22.0/gocciascript-0.22.0-linux-arm64.tar.gz"
+      sha256 "7cd14a2bd8d6e4df7f56274cc911fe94964b0d0a2b7920bfdf991fefc58e983f"
     end
 
     on_intel do
-      url "https://github.com/frostney/GocciaScript/releases/download/0.21.0/gocciascript-0.21.0-linux-x64.tar.gz"
-      sha256 "0f20e33bd07adfabcebfc7afaf8157774319119954ef231a471c51f2b2c0d0bd"
+      url "https://github.com/frostney/GocciaScript/releases/download/0.22.0/gocciascript-0.22.0-linux-x64.tar.gz"
+      sha256 "29d3eaad460abcff619a2a08cb39ce7b4c0d7766c346a2e6d6ca63b9e15f288b"
     end
   end
 
