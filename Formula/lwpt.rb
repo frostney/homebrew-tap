@@ -5,25 +5,25 @@ class Lwpt < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/frostney/lwpt/releases/download/1.1.0/lwpt-1.1.0-macos-arm64.tar.gz"
-      sha256 "d216d8564377489080f4d7517f286fe9f1741bd97421c080823ec78a86544389"
+      url "https://github.com/frostney/lwpt/releases/download/1.2.0/lwpt-1.2.0-macos-arm64.tar.gz"
+      sha256 "18c39cc777127841340e6ce9256069e4b91f458355a1edbabf339d82dd93a7a8"
     end
 
     on_intel do
-      url "https://github.com/frostney/lwpt/releases/download/1.1.0/lwpt-1.1.0-macos-x64.tar.gz"
-      sha256 "c4e31647acf4e719786f47ec0480ee5ac71ae074b56f6a56ecf6181893e149bb"
+      url "https://github.com/frostney/lwpt/releases/download/1.2.0/lwpt-1.2.0-macos-x64.tar.gz"
+      sha256 "d8981c67b4696f5f6cebaae8db7178d452b824d3c850a256d133aaf905f67f0b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/frostney/lwpt/releases/download/1.1.0/lwpt-1.1.0-linux-arm64.tar.gz"
-      sha256 "e6f7bb9415d66248df598febeac9c38aa9830c9acc8e3686c9349dc15e7f5977"
+      url "https://github.com/frostney/lwpt/releases/download/1.2.0/lwpt-1.2.0-linux-arm64.tar.gz"
+      sha256 "cd9d1169937d36c1ca1b1527dbe867b46fbe94fbaf82f03f31965fc6dce08d3a"
     end
 
     on_intel do
-      url "https://github.com/frostney/lwpt/releases/download/1.1.0/lwpt-1.1.0-linux-x64.tar.gz"
-      sha256 "50dab813d7b47c828ae34496f39f16af32659db388eefd4f22e553bf660d0ce4"
+      url "https://github.com/frostney/lwpt/releases/download/1.2.0/lwpt-1.2.0-linux-x64.tar.gz"
+      sha256 "ddc892ff0f53c11c8bc634c155ede0ff83ae158ab8466d209534720267d39c9b"
     end
   end
 
